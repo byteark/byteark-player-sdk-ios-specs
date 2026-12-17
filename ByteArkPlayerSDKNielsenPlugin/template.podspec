@@ -20,7 +20,7 @@ Pod::Spec.new do |spec|
   
   spec.author       = { "ByteArk" => "support@byteark.com" }
 
-  spec.platform     = :ios, "14.0"
+  spec.platform     = :ios, "15.0"
 
   spec.source       = { :git => "git@github.com:byteark/byteark-player-sdk-ios.git", :tag => "nielsen-plugin-v#{spec.version}" }
 
